@@ -1,14 +1,14 @@
 export function Education() {
   const educationItems = [
     {
-      year: "2023 - Now",
-      degree: "SMA",
-      institution: "SMAN 5 Tambun Selatan",
+      year: "2026 - Now",
+      degree: "Computer Science",
+      institution: "IPB University",
     },
     {
-      year: "2020 - 2023",
-      degree: "SMP",
-      institution: "SMP Al Muslim",
+      year: "2023 - 2026",
+      degree: "High School",
+      institution: "SMAN 5 TAMBUN SELATAN",
     },
   ];
 
