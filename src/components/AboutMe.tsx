@@ -19,19 +19,17 @@ export function AboutMe() {
         <div className="mx-auto grid max-w-5xl items-center gap-6 py-12 lg:grid-cols-2 lg:gap-12">
           <div className="retro-card opacity-0 fade-in fade-in-1">
             <h3 className="text-2xl font-bold retro-text text-retro-purple mb-4">
-              My Story
+              My Story 👋 💻 🎹
             </h3>
             <p className="retro-text text-lg">
-              Hey there! I'm Ray — a tech enthusiast 💻 who's been coding since
-              I was a kid 👨‍💻. Over the years, I've fallen in love with
-              JavaScript and all the possibilities it opens up. I'm passionate
-              about building cool, creative, and useful things — from small side
-              projects to big ideas. I'm always exploring new tools, sharpening
-              my skills, and pushing myself to grow as a developer 🚀. Outside
-              of coding, I enjoy writing music and playing instruments like
-              guitar and piano 🎸🎹 — blending creativity into everything I do.
-              My ultimate goal? To keep leveling up and create tech that makes
-              an impact.
+              Hi! I&apos;m Ray, a computer science student at IPB University
+              who&apos;s been coding since I was a kid. I&apos;m passionate
+              about building cool, creative, and useful things. From small side
+              projects to big ideas. Always exploring new tools and sharpening
+              my skills. Outside of coding, I enjoy writing music and playing
+              instruments like guitar and piano. My goal is to keep leveling up
+              and create things that makes an impact. Everyday is yesterday and
+              we don&apos;t look back.
             </p>
           </div>
           <div className="space-y-4 opacity-0 fade-in fade-in-2">

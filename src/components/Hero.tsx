@@ -29,7 +29,7 @@ export function Hero() {
                 Rayyan Muhammad
               </h1>
               <p className="max-w-[600px] text-muted-foreground md:text-xl retro-text opacity-0 fade-in fade-in-2">
-                A student.
+                A computer science student.
               </p>
             </div>
             <div className="flex flex-col gap-2 min-[500px]:flex-row opacity-0 fade-in fade-in-3">
@@ -50,12 +50,13 @@ export function Hero() {
               >
                 Leave a Message
               </a>
-              <button
+              {/* <button
                 onClick={() => setOpen(true)}
                 className="text-left retro-button bg-retro-pink text-white hover:bg-retro-pink/90"
               >
                 Buy me a tea 🍵
-              </button>
+              </button> */}
+              {/* Disable donate button  */}
             </div>
           </div>
         </div>

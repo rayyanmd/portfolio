@@ -29,16 +29,16 @@ export function Projects() {
         "An application that allows musicians to use a metronome with their band members at the same time (synced metronome) with the song structure",
       image: "/projects/metronome.png?height=400&width=600",
       tags: ["JavaScript", "Web Audio API"],
-      liveUrl: "https://metronome.ray.toys/",
+      // liveUrl: "https://metronome.ray.toys/",
       githubUrl: "https://github.com/rayyanmd/metronome-for-band",
     },
-    {
-      title: "Nanabung",
-      description:
-        "A Simple Yet Powerful Finance & Saving Tracker App\n(Coming Soon 😎)",
-      image: "placeholder.svg",
-      tags: ["React Native", "Supabase"],
-    },
+    // {
+    //   title: "Nanabung",
+    //   description:
+    //     "A Simple Yet Powerful Finance & Saving Tracker App\n(Coming Soon 😎)",
+    //   image: "placeholder.svg",
+    //   tags: ["React Native", "Supabase"],
+    // },
   ];
 
   return (

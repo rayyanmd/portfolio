@@ -1,14 +1,17 @@
 export function Education() {
   const educationItems = [
     {
+      image: "https://upload.wikimedia.org/wikipedia/id/0/0f/Logo_IPB.png",
       year: "2026 - Now",
       degree: "Computer Science",
       institution: "IPB University",
     },
     {
+      image:
+        "https://media.licdn.com/dms/image/v2/C560BAQGBgZd-hiG7bA/company-logo_200_200/company-logo_200_200/0/1630657108258?e=2147483647&v=beta&t=A4MuPDJPQyTR6SqTWBB0CAniyBSXIu5vlmQUR_YG1Ug",
       year: "2023 - 2026",
       degree: "High School",
-      institution: "SMAN 5 TAMBUN SELATAN",
+      institution: "SMAN 5 Tambun Selatan",
     },
   ];
 
@@ -35,14 +38,23 @@ export function Education() {
               <div key={index} className="mb-8 relative">
                 <div className="absolute left-[-38px] top-[52px] w-4 h-4 rounded-full bg-retro-purple"></div>
                 <div className="retro-card mt-6">
-                  <div className="font-bold text-retro-purple retro-text text-lg">
-                    {item.year}
-                  </div>
-                  <h3 className="text-xl font-bold retro-text">
-                    {item.degree}
-                  </h3>
-                  <div className="text-muted-foreground retro-text">
-                    {item.institution}
+                  <div className="flex items-center">
+                    <img
+                      src={item.image}
+                      alt={item.institution}
+                      className="w-16 h-16 object-cover rounded-full mr-4"
+                    />
+                    <div>
+                      <div className="font-bold text-retro-purple retro-text text-lg">
+                        {item.year}
+                      </div>
+                      <h3 className="text-xl font-bold retro-text">
+                        {item.institution}
+                      </h3>
+                      <div className="text-muted-foreground retro-text">
+                        {item.degree}
+                      </div>
+                    </div>
                   </div>
                 </div>
               </div>

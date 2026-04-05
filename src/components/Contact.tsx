@@ -1,5 +1,9 @@
-import { Github, Instagram, Linkedin, Mail, Twitter } from "lucide-react";
-import { SiGithub, SiInstagram, SiX } from "@icons-pack/react-simple-icons";
+import {
+  SiGithub,
+  SiInstagram,
+  SiX,
+  SiGmail,
+} from "@icons-pack/react-simple-icons";
 
 export function Contact() {
   const socialLinks = [
@@ -14,14 +18,9 @@ export function Contact() {
       icon: <SiInstagram className="h-6 w-6" />,
     },
     {
-      name: "Twitter",
-      url: "https://twitter.com/ryrysigitaris",
-      icon: <SiX className="h-6 w-6" />,
-    },
-    {
       name: "Email",
-      url: "mailto:rayyan@rayyan.web.id",
-      icon: <Mail className="h-6 w-6" />,
+      url: "mailto:rayyan.mmdd@gmail.com",
+      icon: <SiGmail className="h-6 w-6" />,
     },
   ];
 
