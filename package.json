@@ -12,7 +12,7 @@
     "@icons-pack/react-simple-icons": "^12.7.0",
     "@supabase/supabase-js": "latest",
     "lucide-react": "^0.503.0",
-    "next": "15.2.4",
+    "next": "15.2.8",
     "react": "^19",
     "tailwind-merge": "^2.5.5",
     "tailwind-scrollbar": "^4.0.2",
